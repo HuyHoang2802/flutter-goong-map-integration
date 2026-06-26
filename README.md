@@ -1,17 +1,22 @@
-# mapdemo
+# Flutter Goong Map Integration 
 
-A new Flutter project.
+A Flutter application demonstrating how to integrate map services using MapLibre and the Goong API. This project includes features such as current location tracking, place search with autocomplete, and drawing routes between locations.
 
-## Getting Started
+## Features
+* **Interactive Map**: Display high-quality map tiles using Goong Map.
+* **Location Tracking**: Get the user's current GPS location and display it on the map.
+* **Place Search**: Search for addresses using the **Goong AutoComplete API**.
+* **Geocoding**: Convert selected addresses into exact geographic coordinates (Latitude, Longitude) via the **Goong Place Detail API**.
+* **Routing & Directions**: Calculate distance, travel time, and draw a route (Polyline) between a start and destination using the **Goong Direction API**.
+* **Custom Polyline Decoding**: Encoded polyline strings are decoded algorithmically within the app using bitwise operations without relying on external routing libraries.
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+* **Framework:** Flutter / Dart
+* **Map SDK:** maplibre_gl
+* **Location:** geolocator
+* **Network:** http (REST API)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/YourUsername/flutter-goong-map-integration.git
